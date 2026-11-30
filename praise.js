@@ -1,10 +1,10 @@
 /* 하영시 앱 — 추천 찬양 (매일 갱신) */
-const PRAISE_UPDATED = "2026-11-29";
+const PRAISE_UPDATED = "2026-11-30";
 const PRAISE_PICKS = [
-  { title: "은혜", artist: "손경민", url: "https://www.youtube.com/watch?v=pZuW2CV0mXY", desc: "내가 누려온 모든 것이 당연한 게 아니라 은혜였다는 고백. 지나온 삶을 돌아보며 감사로 하루를 시작하고 싶을 때, 조용히 마음을 모아 듣기 좋아요." },
-  { title: "꽃들도", artist: "마커스워십", url: "https://www.youtube.com/watch?v=0Eq3R4P_NdQ", desc: "꽃들도 구름도 바람도 넓은 바다도, 온 피조물이 예수를 찬양한다는 노래. 눈물의 골짜기를 지나는 중에도 머지않아 열매 맺을 소망을 붙들고 싶을 때 듣기 좋아요." },
-  { title: "예수, 늘 함께 하시네", artist: "마커스워십", url: "https://www.youtube.com/watch?v=4v0oHeJ8-2k", desc: "고단한 인생길, 힘겨운 오늘도 예수께서 내 마음을 아신다는 위로. 후회와 염려를 온전히 맡기고 싶은 날, 믿음의 눈을 들어 주를 보며 듣기 좋아요." },
-  { title: "하나님의 부르심", artist: "피아워십", url: "https://www.youtube.com/watch?v=ShmK97QUzRc&list=RDShmK97QUzRc", desc: "하나님의 부르심에는 후회하심이 없다는 고백. 내가 이 자리에 선 것도 주의 부르심이라는 확신이 필요할 때, 감사와 순종으로 주의 길을 가겠다는 결단을 다지며 듣기 좋아요." },
-  { title: "혼자 걷지 않을 거예요", artist: "예람워십", url: "https://www.youtube.com/watch?v=m38NPe7aWHY&list=PLyVOObgEcbQ5tSfJ_oki_JDSU0XuykU41&index=48", desc: "폭풍 속을 걷는 그대, 불빛조차 보이지 않아도 혼자 걷지 않을 거라는 약속. 외롭고 두려운 마음을 안고 있을 때, 주께서 함께하신다는 따뜻함을 느끼며 듣기 좋아요." },
-  { title: "광야를 지나며", artist: "히즈윌", url: "https://www.youtube.com/watch?v=qaIqilD7QTI", desc: "왜 나를 깊은 어둠 속에 홀로 두시는지 묻는 가운데, 주님만 내 도움이 되심을 고백하는 노래. 광야 같은 시간을 지나는 중에도 멈추지 않고 걷고 싶을 때 듣기 좋아요." },
+  { title: "송축해 내 영혼", artist: "예수전도단 화요모임", url: "https://www.youtube.com/watch?v=IToU4fzyIBo", desc: "전 세계 교회가 함께 부르는 찬양의 고전, 10,000 Reasons. 해 뜨는 새 아침, 어떤 하루가 놓여도 주님을 송축하며 하루를 열고 싶을 때 듣기 좋아요." },
+  { title: "내 모습 이대로", artist: "제이어스", url: "https://www.youtube.com/watch?v=FV5nMb93UwY", desc: "연약한 내 모습 그대로 사랑하신다는 고백. 꾸밈없이 주님 앞에 나아가고 싶을 때, 주의 날개 아래 거하는 평안을 느끼며 듣기 좋아요." },
+  { title: "시간을 뚫고", artist: "WELOVE", url: "https://www.youtube.com/watch?v=A0FUMbDKmLA", desc: "시간을 뚫고 이 땅에 오신 예수님, 꿈 없는 우리에게 그 나라를 보여주시는 분. 지치고 힘없는 날, 주께서 나와 함께하시네를 확인하고 싶을 때 듣기 좋아요." },
+  { title: "시편 139편", artist: "제이어스", url: "https://www.youtube.com/watch?v=v2rt0O2MvM0", desc: "나를 살피시고 아시는 하나님, 앉고 일어섬까지 아시는 분의 고백. 혼자라고 느껴질 때, 주께서 나를 기묘하게 지으셨음을 기억하며 듣기 좋아요." },
+  { title: "사랑한다 말하시네", artist: "GIFTED", url: "https://www.youtube.com/watch?v=A_SEQKpeHVw", desc: "아무런 자격도 없는 나를 위해 '사랑한다' 말씀하시는 주님. 은혜가 실감나지 않는 날, 값없이 의롭다 하시는 칭의의 복음을 조용히 되새기며 듣기 좋아요." },
+  { title: "나의 하나님", artist: "예람워십", url: "https://www.youtube.com/watch?v=YnyY7dsWPg0", desc: "완전한 사랑을 찬양하는 인격적인 고백, '나의 하나님'. 2023 예람 투어의 감동이 담긴 라이브로, 주님과의 친밀함을 깊이 느끼고 싶을 때 듣기 좋아요." },
 ];
