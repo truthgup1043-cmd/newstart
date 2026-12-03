@@ -1,10 +1,10 @@
 /* 하영시 앱 — 추천 찬양 (매일 갱신) */
-const PRAISE_UPDATED = "2026-12-02";
+const PRAISE_UPDATED = "2026-12-03";
 const PRAISE_PICKS = [
-  { title: "날마다 숨쉬는 순간마다", artist: "예람워십", url: "https://www.youtube.com/watch?v=IbHQoURUKNo", desc: "기쁨과 안식뿐 아니라 아픔과 수고까지도, 주님이 주신 가장 좋은 것임을 고백하는 찬송가. 하루의 모든 순간에 함께하시는 주님을 묵상하며 감사로 시작하고 싶을 때 듣기 좋아요." },
-  { title: "하나님의 은혜", artist: "소리엘", url: "https://www.youtube.com/watch?v=uRsorIufY4s", desc: "나를 지으시고 부르시고 보내신 분이 하나님이심을 고백하는 소리엘의 대표곡. '나의 나 된 것은 다 하나님의 은혜라'는 고백이 지친 마음에 위로가 되는 곡이에요." },
-  { title: "꽃들도", artist: "마커스워십", url: "https://www.youtube.com/watch?v=0Eq3R4P_NdQ", desc: "눈물 골짝을 지나 마침내 꽃이 피고 영광의 주가 오신다는 소망의 찬양. 광야 같은 시간을 걷는 이들에게, 머잖아 열매 맺을 날을 바라보며 듣기 좋아요." },
-  { title: "주님 마음 내게 주소서", artist: "꿈의교회(김학중 목사)", url: "https://www.youtube.com/watch?v=3_TSuj-ODzQ", desc: "선한 것 하나 없는 내 마음을 주께 드리며 주님의 마음을 구하는 간절한 기도. 내 뜻이 아닌 주님의 뜻이 이루어지기를 소망하며 기도할 때 듣기 좋아요." },
-  { title: "사랑한다 말하시네", artist: "GIFTED", url: "https://www.youtube.com/watch?v=A_SEQKpeHVw", desc: "아무런 자격도 소망도 없는 나를 향해 '사랑한다' 말씀하시는 하나님의 음성. 있는 모습 그대로 사랑받는 자녀임을 확인하고 싶을 때, 조용히 위로받으며 듣기 좋아요." },
-  { title: "여기에 있다고", artist: "J-FLOW WORSHIP", url: "https://www.youtube.com/watch?v=W_NVB3hI2nU", desc: "말로 다 표현할 수 없는 연약함 속에서도, 우리의 연약함을 아시는 예수님의 긍휼을 바라며 그 이름을 부르는 고백. 답이 보이지 않는 날, 남녀 듀엣의 애절한 선율과 함께 기도하듯 듣기 좋아요." },
+  { title: "예수 사랑하심은", artist: "파타커스 워십", url: "https://www.youtube.com/watch?v=sDOL6ZMshcI", desc: "새찬송가 563장. '날 사랑하심 성경에 써 있네' — 어린아이처럼 단순하게 고백하는 예수님의 사랑. 사랑이 식어가는 시대에 하나님의 사랑을 다시 바라보며 회복과 평안을 누리고 싶을 때 듣기 좋아요." },
+  { title: "지금까지 지내온 것", artist: "구한나", url: "https://www.youtube.com/watch?v=veKPJgs9-pw", desc: "새찬송가 301장. 지나온 모든 날이 주의 크신 은혜였음을 고백하는 찬송. 한 해를 돌아보며 감사로 마음을 정리하고 싶을 때, 조용히 묵상하며 듣기 좋아요." },
+  { title: "예수, 늘 함께 하시네", artist: "마커스워십", url: "https://www.youtube.com/watch?v=4v0oHeJ8-2k", desc: "마커스워십 2017 수록곡. 고단한 인생길, 힘겨운 오늘도 예수님이 내 마음을 아시고 늘 함께하신다는 고백. '이 또한 지나가리라'는 믿음으로 하루를 마치고 싶을 때 듣기 좋아요." },
+  { title: "송축해 내 영혼", artist: "예수전도단 화요모임", url: "https://www.youtube.com/watch?v=IToU4fzyIBo", desc: "'10,000 Reasons'의 한국어 버전. 해가 뜨는 새 아침부터 내 영혼아 주를 송축하라는 고백. 하루를 찬양으로 시작하며 마음을 주께로 들어 올리고 싶을 때 듣기 좋아요." },
+  { title: "혼자 걷지 않을 거예요", artist: "예람워십", url: "https://www.youtube.com/watch?v=m38NPe7aWHY", desc: "2024년 멜론 CCM 차트 1위곡. 폭풍 속을 걷는 그대에게 '혼자 걷지 않을 거예요'라고 약속하시는 주님. 외롭고 두려운 날, 주님이 함께 걷고 계심을 붙들고 싶을 때 듣기 좋아요." },
+  { title: "하나님의 부르심", artist: "피아워십", url: "https://www.youtube.com/watch?v=ShmK97QUzRc", desc: "피아워십 정규앨범 2022 수록곡. '하나님의 부르심에는 후회하심이 없네' — 작은 나를 부르신 뜻을 믿고 순종으로 걸어가겠다는 고백. 내 부르심과 사명을 다시 붙들고 싶을 때 듣기 좋아요." },
 ];
