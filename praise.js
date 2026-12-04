@@ -1,10 +1,10 @@
 /* 하영시 앱 — 추천 찬양 (매일 갱신) */
-const PRAISE_UPDATED = "2026-12-04";
+const PRAISE_UPDATED = "2026-12-05";
 const PRAISE_PICKS = [
-  { title: "주님 약속하신 말씀 위에서", artist: "피아워십", url: "https://www.youtube.com/watch?v=cR6NZwPG2uQ", desc: "새찬송가 546장. '굳게 서리 영원하신 말씀 위에' — 흔들리는 상황에서도 주님의 약속을 붙들고 굳게 서겠다는 고백. 믿음이 흔들릴 때, 약속의 말씀 위에 다시 서고 싶을 때 듣기 좋아요." },
-  { title: "이 눈에 아무증거 아니 뵈어도", artist: "비컴퍼니", url: "https://www.youtube.com/watch?v=HxPy-Vk3GPc", desc: "새찬송가 545장. 눈에 보이는 증거가 없어도 믿음만을 가지고 걸어가겠다는 고백. 앞이 보이지 않는 길목에서, 의심 대신 믿음을 선택하고 싶을 때 듣기 좋아요." },
-  { title: "어둔 날 다 지나고", artist: "WELOVE", url: "https://www.youtube.com/watch?v=EqDL2-OW1Z4", desc: "WELOVE 2021년 앨범 'Your Kingdom, Our Home' 수록곡. 어두운 날이 지나고 주님이 빛을 발하실 소망을 노래하는 곡. 지친 하루 끝, 천국의 소망을 바라보며 위로받고 싶을 때 듣기 좋아요." },
-  { title: "은혜", artist: "손경민", url: "https://www.youtube.com/watch?v=uVOOXOLCpm0", desc: "손경민 목사의 대표곡. '내가 누려왔던 모든 것들이 당연한 것 아니라 은혜였소' — 지나온 모든 순간이 은혜였음을 고백하는 찬양. 한 해를 돌아보며 감사로 마음을 채우고 싶을 때 듣기 좋아요." },
-  { title: "함께 지어져 가네", artist: "팀룩워십", url: "https://www.youtube.com/watch?v=X-Q_pgX8wJY", desc: "팀룩워십 2023년 디지털 싱글. 엡 2:21-22 말씀처럼, 우리 각자가 연결되어 주 안에서 성전이 되어간다는 고백. 교회 공동체의 소중함을 되새기고 싶을 때, 함께 예배하고 싶을 때 듣기 좋아요." },
-  { title: "주 예수 나의 산 소망", artist: "POD Worship", url: "https://www.youtube.com/watch?v=Y4_b54ca0xA", desc: "필 위컴 'Living Hope'의 한국어 버전. 절망의 수렁에서 건지신 주님, 죽음을 이기신 부활의 소망을 노래하는 곡. 소망이 필요한 아침, 부활의 기쁨으로 하루를 시작하고 싶을 때 듣기 좋아요." },
+  { title: "주의 친절한 팔에 안기세", artist: "피아워십", url: "https://www.youtube.com/watch?v=snocWbEamMY", desc: "새찬송가 405장. '주의 친절한 팔에 안기세' — 지치고 무거운 마음을 주의 품에 맡기는 고백. 위로가 필요한 저녁, 주님의 품 안에서 쉬고 싶을 때 듣기 좋아요." },
+  { title: "선한 목자 되신 우리 주", artist: "피아워십", url: "https://www.youtube.com/watch?v=2pCxsWUa6Zk", desc: "새찬송가 569장. 선한 목자 되신 주님이 우리를 인도하시고 돌보신다는 고백. 길을 잃은 듯한 마음일 때, 목자 되신 주님을 따라 다시 걸어가고 싶을 때 듣기 좋아요." },
+  { title: "전능하신 나의 주 하나님은", artist: "마커스워십", url: "https://www.youtube.com/watch?v=9vS0aGxVHjk", desc: "마커스워십 ON vol.2 수록곡. 전능하신 하나님을 높이는 힘 있는 찬양. 내 힘이 다한 자리에서, 하나님의 크심을 다시 바라보고 싶을 때 듣기 좋아요." },
+  { title: "하나님의 부르심", artist: "마커스워십", url: "https://www.youtube.com/watch?v=alH63KOscus", desc: "손경민 작곡, 마커스워십 라이브 클립. '하나님의 부르심에는 후회하심이 없네' — 나를 부르신 뜻을 믿고 순종으로 걸어가겠다는 고백. 소명을 다시 붙들고 싶을 때 듣기 좋아요." },
+  { title: "주님의 선하심", artist: "팀룩워십", url: "https://www.youtube.com/watch?v=zt1A1jrqUyg", desc: "Bethel Music 'Goodness of God'의 한국어 버전, 팀룩워십 2020 TLMC 라이브. '내 평생에 선하심과 주의 인자하심이 정녕 나를 따르리니' — 어두운 날에도 신실하신 주님의 선하심을 노래하는 곡. 감사로 하루를 마무리하고 싶을 때 듣기 좋아요." },
+  { title: "사랑한다 말하시네", artist: "거리의 예배자", url: "https://www.youtube.com/watch?v=DaURcrMMKmk", desc: "기프티드 원곡을 거리의 예배자가 부른 버전. 자격 없는 나를 향해 '사랑한다' 말씀하시는 주님의 음성을 노래하는 곡. 외롭고 슬픈 마음일 때, 주님의 사랑을 확인하고 싶을 때 듣기 좋아요." },
 ];
