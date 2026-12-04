@@ -1,10 +1,10 @@
 /* 하영시 앱 — 추천 찬양 (매일 갱신) */
-const PRAISE_UPDATED = "2026-12-03";
+const PRAISE_UPDATED = "2026-12-04";
 const PRAISE_PICKS = [
-  { title: "예수 사랑하심은", artist: "파타커스 워십", url: "https://www.youtube.com/watch?v=sDOL6ZMshcI", desc: "새찬송가 563장. '날 사랑하심 성경에 써 있네' — 어린아이처럼 단순하게 고백하는 예수님의 사랑. 사랑이 식어가는 시대에 하나님의 사랑을 다시 바라보며 회복과 평안을 누리고 싶을 때 듣기 좋아요." },
-  { title: "지금까지 지내온 것", artist: "구한나", url: "https://www.youtube.com/watch?v=veKPJgs9-pw", desc: "새찬송가 301장. 지나온 모든 날이 주의 크신 은혜였음을 고백하는 찬송. 한 해를 돌아보며 감사로 마음을 정리하고 싶을 때, 조용히 묵상하며 듣기 좋아요." },
-  { title: "예수, 늘 함께 하시네", artist: "마커스워십", url: "https://www.youtube.com/watch?v=4v0oHeJ8-2k", desc: "마커스워십 2017 수록곡. 고단한 인생길, 힘겨운 오늘도 예수님이 내 마음을 아시고 늘 함께하신다는 고백. '이 또한 지나가리라'는 믿음으로 하루를 마치고 싶을 때 듣기 좋아요." },
-  { title: "송축해 내 영혼", artist: "예수전도단 화요모임", url: "https://www.youtube.com/watch?v=IToU4fzyIBo", desc: "'10,000 Reasons'의 한국어 버전. 해가 뜨는 새 아침부터 내 영혼아 주를 송축하라는 고백. 하루를 찬양으로 시작하며 마음을 주께로 들어 올리고 싶을 때 듣기 좋아요." },
-  { title: "혼자 걷지 않을 거예요", artist: "예람워십", url: "https://www.youtube.com/watch?v=m38NPe7aWHY", desc: "2024년 멜론 CCM 차트 1위곡. 폭풍 속을 걷는 그대에게 '혼자 걷지 않을 거예요'라고 약속하시는 주님. 외롭고 두려운 날, 주님이 함께 걷고 계심을 붙들고 싶을 때 듣기 좋아요." },
-  { title: "하나님의 부르심", artist: "피아워십", url: "https://www.youtube.com/watch?v=ShmK97QUzRc", desc: "피아워십 정규앨범 2022 수록곡. '하나님의 부르심에는 후회하심이 없네' — 작은 나를 부르신 뜻을 믿고 순종으로 걸어가겠다는 고백. 내 부르심과 사명을 다시 붙들고 싶을 때 듣기 좋아요." },
+  { title: "주님 약속하신 말씀 위에서", artist: "피아워십", url: "https://www.youtube.com/watch?v=cR6NZwPG2uQ", desc: "새찬송가 546장. '굳게 서리 영원하신 말씀 위에' — 흔들리는 상황에서도 주님의 약속을 붙들고 굳게 서겠다는 고백. 믿음이 흔들릴 때, 약속의 말씀 위에 다시 서고 싶을 때 듣기 좋아요." },
+  { title: "이 눈에 아무증거 아니 뵈어도", artist: "비컴퍼니", url: "https://www.youtube.com/watch?v=HxPy-Vk3GPc", desc: "새찬송가 545장. 눈에 보이는 증거가 없어도 믿음만을 가지고 걸어가겠다는 고백. 앞이 보이지 않는 길목에서, 의심 대신 믿음을 선택하고 싶을 때 듣기 좋아요." },
+  { title: "어둔 날 다 지나고", artist: "WELOVE", url: "https://www.youtube.com/watch?v=EqDL2-OW1Z4", desc: "WELOVE 2021년 앨범 'Your Kingdom, Our Home' 수록곡. 어두운 날이 지나고 주님이 빛을 발하실 소망을 노래하는 곡. 지친 하루 끝, 천국의 소망을 바라보며 위로받고 싶을 때 듣기 좋아요." },
+  { title: "은혜", artist: "손경민", url: "https://www.youtube.com/watch?v=uVOOXOLCpm0", desc: "손경민 목사의 대표곡. '내가 누려왔던 모든 것들이 당연한 것 아니라 은혜였소' — 지나온 모든 순간이 은혜였음을 고백하는 찬양. 한 해를 돌아보며 감사로 마음을 채우고 싶을 때 듣기 좋아요." },
+  { title: "함께 지어져 가네", artist: "팀룩워십", url: "https://www.youtube.com/watch?v=X-Q_pgX8wJY", desc: "팀룩워십 2023년 디지털 싱글. 엡 2:21-22 말씀처럼, 우리 각자가 연결되어 주 안에서 성전이 되어간다는 고백. 교회 공동체의 소중함을 되새기고 싶을 때, 함께 예배하고 싶을 때 듣기 좋아요." },
+  { title: "주 예수 나의 산 소망", artist: "POD Worship", url: "https://www.youtube.com/watch?v=Y4_b54ca0xA", desc: "필 위컴 'Living Hope'의 한국어 버전. 절망의 수렁에서 건지신 주님, 죽음을 이기신 부활의 소망을 노래하는 곡. 소망이 필요한 아침, 부활의 기쁨으로 하루를 시작하고 싶을 때 듣기 좋아요." },
 ];
