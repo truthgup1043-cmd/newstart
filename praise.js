@@ -1,10 +1,10 @@
 /* 하영시 앱 — 추천 찬양 (매일 갱신) */
-const PRAISE_UPDATED = "2026-12-07";
+const PRAISE_UPDATED = "2026-12-09";
 const PRAISE_PICKS = [
-  { title: "그날", artist: "J-FLOW WORSHIP", url: "https://www.youtube.com/watch?v=_yCywFGqLMc", desc: "시편 84편에서 온 J-FLOW WORSHIP 오리지널 CCM, 2026년 12월 주간 차트 1위. 주님의 임재를 사모하며 언젠가 마주할 눈부시게 아름다운 그날을 기다리는 고백. 긴 침묵 속에서도 소망을 붙들고 싶을 때, 잔잔한 인디 R&B 선율과 함께 듣기 좋아요." },
-  { title: "잠이 올 것 같아", artist: "J-FLOW WORSHIP", url: "https://www.youtube.com/watch?v=RmLROIbdyb0", desc: "시편 4편 8절 — 잠들지 못하는 밤, 아버지의 품 안에서 평안히 쉬고 싶은 기도. 온갖 생각과 걱정을 내려놓고 잠자리에 들기 전, 따뜻한 어쿠스틱 선율로 마음을 가라앉히고 싶을 때 듣기 좋아요." },
-  { title: "시간을 뚫고", artist: "위러브", url: "https://www.youtube.com/watch?v=A0FUMbDKmLA", desc: "위러브의 대표곡. 시간을 뚫고 이 땅에 오신 예수님, 우리와 영원히 함께하신다는 고백. 성탄을 앞둔 12월, 오신 주님을 묵상하며 듣기 좋아요." },
-  { title: "공감하시네", artist: "위러브", url: "https://www.youtube.com/watch?v=4jH3MqokNMw", desc: "위러브 김강현 작사·작곡. 아픈 마음을 아시고 가까이서 공감하시는 주님을 노래한 곡. 혼자라고 느껴질 때, 주님이 내 곁에 앉아 계심을 확인하고 싶을 때 듣기 좋아요." },
-  { title: "내 영혼이 은총 입어", artist: "피아워십", url: "https://www.youtube.com/watch?v=s_12sB7ciuM", desc: "찬송가 438장, 피아워십 목요예배 라이브. 중한 죄짐을 벗고 주 예수와 동행하는 천국 같은 기쁨을 노래하는 찬송. 은혜를 되새기며 감사로 하루를 시작하고 싶을 때 듣기 좋아요." },
-  { title: "지금까지 지내온 것", artist: "마커스워십", url: "https://www.youtube.com/watch?v=QyrkZJaT7vI", desc: "'God's great grace it is has brought us' 한국어 버전, 마커스워십 목요예배 라이브. 지금까지 지내온 모든 것이 주의 은혜였음을 고백하는 곡. 한 해를 돌아보며 감사의 고백을 드리고 싶을 때 듣기 좋아요." },
+  { title: "부르신 곳에서", artist: "마커스워십", url: "https://www.youtube.com/watch?v=5Su-FPh0MlA", desc: "어떤 상황에서도 부르신 그 자리에서 예배하겠다는 고백. 맡겨진 자리와 일상이 버겁게 느껴질 때, 그곳이 예배의 자리임을 다시 붙들고 싶을 때 듣기 좋아요." },
+  { title: "선한 능력으로", artist: "마커스워십", url: "https://www.youtube.com/watch?v=vG_E39ZYAjs", desc: "디트리히 본회퍼의 시에 곡을 붙인 찬양으로, 절망 속에서도 주의 선한 능력으로 일어서리라는 고백. 고난의 길을 지나는 날 아침에 마음을 다잡으며 듣기 좋아요." },
+  { title: "내 모습 이대로", artist: "제이어스", url: "https://www.youtube.com/watch?v=FV5nMb93UwY", desc: "연약함 그대로, 내 모습 이대로 사랑하신다는 주님의 사랑을 노래하는 곡. 부족한 나를 자책하게 되는 날, 주의 날개 아래 거하는 평안을 누리고 싶을 때 듣기 좋아요." },
+  { title: "꽃들도", artist: "마커스워십", url: "https://www.youtube.com/watch?v=0Eq3R4P_NdQ", desc: "눈물 골짜기를 지나 마침내 꽃들이 피고 영광의 주가 오시리라는 소망의 찬양. 꽃들도 구름도 바람도 찬양하듯, 창조 세계와 함께 주를 높이고 싶을 때 듣기 좋아요." },
+  { title: "어둔 날 다 지나고", artist: "WELOVE", url: "https://www.youtube.com/watch?v=EqDL2-OW1Z4", desc: "어둔 날이 다 지나고 주가 빛을 발하시며 쓰러져 가는 영혼을 붙잡아 주신다는 소망의 고백. 긴 어둠을 지나는 것 같을 때 한 걸음씩 주와 함께 걷고 싶을 때 듣기 좋아요." },
+  { title: "사랑한다 말하시네", artist: "GIFTED", url: "https://www.youtube.com/watch?v=A_SEQKpeHVw", desc: "아무런 자격도 소망도 없는 나를 위해 '사랑한다' 말씀하시는 하나님의 음성을 담은 곡. 지친 마음에 값없이 의롭다 하시는 은혜를 조용히 새기고 싶을 때 듣기 좋아요." },
 ];
